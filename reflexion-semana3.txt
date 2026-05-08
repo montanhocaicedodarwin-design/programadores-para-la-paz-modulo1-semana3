@@ -1,0 +1,6 @@
+Es muy importrante llevar un registro de los proyectos de software, ya que tener un registro
+del control de versiones nos permite saber que modificamos, cuando realizamos el cambio,
+quie realizo en cambio y poder indentificar si ahay algun error, como podemor corregirlo.
+Ya que es un proyecto que lleva mucha informacion; seria muy dificil buscar algun allasgo
+si no sabemos de donde proviene, Por eso debemos llevar un registro de versiones para
+identificar el problemas mas rapido...

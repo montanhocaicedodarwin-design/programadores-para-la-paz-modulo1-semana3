@@ -1,0 +1,10 @@
+Repositorio: Es un espacio o sistema destinado a almacesar  organizar
+informacion sea fisca o degital tambien seutiliza para gestionar informacio
+se digital o fisica.
+
+Commit: El commit nos permite guardar la informacion, es decir nos imprime
+una fotografia de los cambio realizados.
+
+Push: El pus nos permite sivir la informacion que emos impreso en el commit
+para guerdarla en un espacio remoto ques el reposotorio.
+
